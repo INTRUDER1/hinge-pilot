@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="acc_desc">Shows a bubble over Hinge. When you tap it, reads the profile on screen and suggests openers. It only likes a prompt and types a comment after you tap \"Like + type\". It never presses Send.</string>
+</resources>

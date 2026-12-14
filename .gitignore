@@ -1,0 +1,14 @@
+.env
+*.env
+history.jsonl
+*.apk
+*.aab
+*.jks
+*.keystore
+key.properties
+local.properties
+.gradle/
+build/
+__pycache__/
+.idea/
+*.iml
