@@ -4,6 +4,16 @@ An opener and reply assistant for Hinge on Android. It reads the profile or chat
 on your screen, suggests a few lines, and types the one you pick. **You always
 tap Send yourself**: the app refuses to press Send, Rose or Priority like.
 
+## Screenshots
+
+| Openers | Replies | Settings |
+|---|---|---|
+| <img src="docs/screenshots/openers.png" width="200" alt="Suggested openers for a profile"> | <img src="docs/screenshots/replies.png" width="200" alt="Suggested replies in a chat"> | <img src="docs/screenshots/settings.png" width="200" alt="API keys and models"> |
+
+All data shown is made up.
+
+## What's inside
+
 | Folder | What it is |
 |---|---|
 | `android/` | The phone app: an accessibility service that shows a ✨ bubble over Hinge |
